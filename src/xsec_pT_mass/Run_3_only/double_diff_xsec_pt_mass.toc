@@ -1,0 +1,6 @@
+\beamer@sectionintoc {1}{Overview}{2}{0}{1}
+\beamer@sectionintoc {2}{Events from Runs 2 and 3 (Input Files Used)}{3}{0}{2}
+\beamer@sectionintoc {3}{Event Selection Applied}{4}{0}{3}
+\beamer@sectionintoc {4}{Yields, Signal, and Subtracted Plots}{5}{0}{4}
+\beamer@sectionintoc {5}{LH2 Cross-Section Results}{16}{0}{5}
+\beamer@sectionintoc {6}{LD2 Cross-Section Results}{23}{0}{6}
