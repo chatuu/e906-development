@@ -42,9 +42,9 @@
 \end{frame}
 
 % --- OVERVIEW SLIDE ---
-\begin{frame}[fragile]{Overview and Kinematic Phase Space}
+\begin{frame}[fragile]{Overview and The Kinematic Phase Space}
     \begin{itemize}
-        \item Necessasity of road-dependancy systematic
+        \item Necessity of road-dependancy systematic
         \item Double Differential Cross-Section results (pT, Mass)
     \end{itemize}
     
@@ -247,10 +247,13 @@ With $\nu = \text{ndf} = N_{\text{bins}}$ degrees of freedom:
     \frac{\chi^2_r}{\text{ndf}} = \frac{\chi^2_r}{\nu}
 \end{equation*}
 \end{block}
+\begin{itemize}
+    \item \textbf{We left out the systematic uncertainties because they are likely 100\% correlated between roadsets.}
+\end{itemize}
 \normalsize
 \end{frame}
 
-\begin{frame}{Chi\^2 test comparison}
+\begin{frame}{$\chi^{2}$ test comparison}
 \begin{columns}[T, onlytextwidth]
     \begin{column}{0.49\textwidth}
         \centering
@@ -324,7 +327,9 @@ Testing statistical fluctuation of each roadset around the weighted-average hypo
 \scriptsize
 \textbf{Remark:} Mean $\chi^2/\text{ndf}$ for LH2 target is: \textbf{0.8983} and Mean $\chi^2/\text{ndf}$ for LD2 target is: \textbf{0.8728}.\\[0.12cm]
 \textcolor{red}{\textbf{Based on the calculations, it is safe to drop systematic due to the road dependancy.}}\\[0.12cm]
-$p$-values are computed from the right tail of the $\chi^2_\nu$ distribution ($\nu = \text{ndf}$) for $\chi^2 = \sum_i [(y_i - \bar{y}_i)/\sigma_{\text{data},i}]^2$.
+$p$-values are computed from the right tail of the $\chi^2_\nu$ distribution ($\nu = \text{ndf}$) for $\chi^2 = \sum_i [(y_i - \bar{y}_i)/\sigma_{\text{data},i}]^2$.\\
+\vspace{0.2cm}
+\textbf{We will no longer include a systematic error due to the roadset-dependent normalization issue.}
 \end{flushleft}
 \normalsize
 \end{frame}
@@ -333,6 +338,14 @@ $p$-values are computed from the right tail of the $\chi^2_\nu$ distribution ($\
 % SECTION: DOUBLE DIFFERENTIAL CROSS-SECTION (PT, MASS)
 % ==========================================
 \section{Double Differential Cross-Section ($p_T$, Mass)}
+
+\begin{frame}[plain,c]
+    \begin{center}
+        \begin{beamercolorbox}[sep=12pt,center,shadow=true,rounded=true]{title}
+            \usebeamerfont{title}\Large Determination of the DY Absolute Double Differential Cross-Section ($p_T$, Mass)\par
+        \end{beamercolorbox}
+    \end{center}
+\end{frame}
 
 \begin{frame}{Changes made}
 \scriptsize

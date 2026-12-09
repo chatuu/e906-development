@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Define the target tex file matching the python script
-TEX_FILE="DY_Unfolding_Update.tex"
+TEX_FILE="Dropping_Road_Dependancy_and_pT_Mass_XSec.tex"
 
 echo "=========================================="
 echo "1. Generating LaTeX Source Code..."
@@ -28,4 +28,4 @@ echo "4. Cleaning up Auxiliary Files..."
 echo "=========================================="
 rm -f *.aux *.log *.nav *.out *.snm *.toc
 
-echo -e "\n[SUCCESS] Slides successfully compiled to DY_Unfolding_Update.pdf"
+echo -e "\n[SUCCESS] Slides successfully compiled to Dropping_Road_Dependancy_and_pT_Mass_XSec.pdf"

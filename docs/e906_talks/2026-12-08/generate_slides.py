@@ -3,7 +3,7 @@ import csv
 import os
 import numpy as np
 
-OUTPUT_TEX = "DY_Unfolding_Update.tex"
+OUTPUT_TEX = "Dropping_Road_Dependancy_and_pT_Mass_XSec.tex"
 CHI2_SLIDE_TEX = (
     "/root/github/e906-development/docs/e906_talks/2026-12-08/chi2_tables/"
     "chi2_pT_beamer_slide.tex"
@@ -211,7 +211,9 @@ def _build_pvalue_slide(roadset_summary: dict, roadsets_order: list) -> str:
         r"\scriptsize" "\n"
         f"\\textbf{{Remark:}} Mean $\\chi^2/\\text{{ndf}}$ for LH2 target is: \\textbf{{{mean_lh2_str}}} and Mean $\\chi^2/\\text{{ndf}}$ for LD2 target is: \\textbf{{{mean_ld2_str}}}.\\\\[0.12cm]\n"
         r"\textcolor{red}{\textbf{Based on the calculations, it is safe to drop systematic due to the road dependancy.}}\\[0.12cm]" "\n"
-        r"$p$-values are computed from the right tail of the $\chi^2_\nu$ distribution ($\nu = \text{ndf}$) for $\chi^2 = \sum_i [(y_i - \bar{y}_i)/\sigma_{\text{data},i}]^2$." "\n"
+        r"$p$-values are computed from the right tail of the $\chi^2_\nu$ distribution ($\nu = \text{ndf}$) for $\chi^2 = \sum_i [(y_i - \bar{y}_i)/\sigma_{\text{data},i}]^2$.\\" "\n"
+        r"\vspace{0.2cm}" "\n"
+        r"\textbf{We will no longer include a systematic error due to the roadset-dependent normalization issue.}" "\n"
         r"\end{flushleft}" "\n"
         r"\normalsize" "\n"
         r"\end{frame}"
@@ -310,9 +312,12 @@ def get_single_diff_xsec_slides() -> str:
         r"    \frac{\chi^2_r}{\text{ndf}} = \frac{\chi^2_r}{\nu}" "\n"
         r"\end{equation*}" "\n"
         r"\end{block}" "\n"
+        r"\begin{itemize}" "\n"
+        r"    \item \textbf{We left out the systematic uncertainties because they are likely 100\% correlated between roadsets.}" "\n"
+        r"\end{itemize}" "\n"
         r"\normalsize" "\n"
         r"\end{frame}" "\n\n"
-        r"\begin{frame}{Chi\^2 test comparison}" "\n"
+        r"\begin{frame}{$\chi^{2}$ test comparison}" "\n"
         r"\begin{columns}[T, onlytextwidth]" "\n"
         r"    \begin{column}{0.49\textwidth}" "\n"
         r"        \centering" "\n"
@@ -348,6 +353,13 @@ def get_double_diff_pt_mass_slides() -> str:
         "% SECTION: DOUBLE DIFFERENTIAL CROSS-SECTION (PT, MASS)\n",
         "% ==========================================\n",
         r"\section{Double Differential Cross-Section ($p_T$, Mass)}" "\n\n",
+        r"\begin{frame}[plain,c]" "\n",
+        r"    \begin{center}" "\n",
+        r"        \begin{beamercolorbox}[sep=12pt,center,shadow=true,rounded=true]{title}" "\n",
+        r"            \usebeamerfont{title}\Large Determination of the DY Absolute Double Differential Cross-Section ($p_T$, Mass)\par" "\n",
+        r"        \end{beamercolorbox}" "\n",
+        r"    \end{center}" "\n",
+        r"\end{frame}" "\n\n",
         r"\begin{frame}{Changes made}" "\n",
         r"\scriptsize" "\n",
         r"    \begin{itemize}" "\n",
@@ -538,7 +550,7 @@ def main():
 % --- OVERVIEW SLIDE ---
 \begin{frame}[fragile]{Overview and The Kinematic Phase Space}
     \begin{itemize}
-        \item Necessasity of road-dependancy systematic
+        \item Necessity of road-dependancy systematic
         \item Double Differential Cross-Section results (pT, Mass)
     \end{itemize}
     
