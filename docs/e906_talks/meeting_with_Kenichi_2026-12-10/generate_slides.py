@@ -523,6 +523,11 @@ def get_procedure_and_comparison_slides() -> str:
             "CrossSection_LD2_geom_vs_pT.pdf",
             "./singledifferential_xsec_plots_run3/CrossSection_AllRoadsets_LD2_geom_vs_pT.pdf",
         ),
+        (
+            "Weighted Average Vs Merged Cross-Sections",
+            "./weightedVsMergedXSecPlots/c_wavg_vs_mrg62_67_70_LH2_geom_stat_only.pdf",
+            "./weightedVsMergedXSecPlots/c_wavg_vs_mrg62_67_70_LD2_geom_stat_only.pdf",
+        ),
     ]
 
     slides = [
